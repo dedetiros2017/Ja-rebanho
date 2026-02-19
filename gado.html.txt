@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JA Agronegócios - Lotes</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    text-align: center;
+    margin: 0;
+}
+
+header{
+    background-color: #2e7d32;
+    color: white;
+    padding: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.container{
+    padding: 20px;
+}
+
+.botao{
+    display: block;
+    background-color: white;
+    margin: 15px auto;
+    padding: 30px;
+    width: 90%;
+    max-width: 400px;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    text-decoration: none;
+    color: #2e7d32;
+}
+
+.numero{
+    font-size: 50px;
+    display: block;
+    margin-top: 10px;
+    color: #000;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+JA Agronegócios<br>
+Morro Vermelho
+</header>
+
+<div class="container">
+
+<a class="botao" href="#">
+Lote 01 - Vacas Lactação
+<span class="numero">35</span>
+</a>
+
+<a class="botao" href="#">
+Lote 02 - Novilhas
+<span class="numero">18</span>
+</a>
+
+<a class="botao" href="#">
+Lote 03 - Bezerros
+<span class="numero">22</span>
+</a>
+
+<a class="botao" href="#">
+Lote 04 - Secas
+<span class="numero">12</span>
+</a>
+
+</div>
+
+</body>
+</html>
+
